@@ -4,7 +4,7 @@ Siin on ainult andmed Shitboxi level 5 jaoks. Mäng ise on mujal.
 
 Iga kaust (`v2`, ...) on üks andmete vorming. Mäng loeb seda, mille jaoks ta on tehtud, ja vanad jäävad alles.
 
-`v2` on praegu ainult tee Tallinnast Raplasse ja selle ümbrus.
+Selles harus on veel avaldamata andmed Pärnu ja Tartu jaoks: `v2` katab lisaks Raplale Tallinna–Pärnu, Tallinna–Tartu ja Pärnu–Tartu tee, Pärnu ranniku ning Tartu ja Emajõe.
 
 ## Allikad ja litsentsid
 
