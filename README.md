@@ -1,0 +1,17 @@
+# shitbox-2: Eesti kaart
+
+Siin on ainult andmed Shitboxi level 5 jaoks. Mäng ise on mujal.
+
+Iga kaust (`v2`, ...) on üks andmete vorming. Mäng loeb seda, mille jaoks ta on tehtud, ja vanad jäävad alles.
+
+`v2` on praegu ainult tee Tallinnast Raplasse ja selle ümbrus.
+
+## Allikad ja litsentsid
+
+- Kaardiandmed © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright), detsember 2026
+- Maa- ja Ruumiamet: Eesti topograafia andmekogu ja kõrgusmudel, detsember 2026 (avaandmete litsents)
+- Ehitisregister ja metsaregister (Keskkonnaagentuur), avaandmed, detsember 2026
+
+Failid on osaliselt tehtud OpenStreetMapi andmetest ja neid jagame samuti ODbL litsentsi all.
+
+Kodudest on siin ainult kuju, suurus, aasta ja kasutus, mitte aadresse ega nimesid.
