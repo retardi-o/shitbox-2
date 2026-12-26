@@ -6,6 +6,8 @@ Iga kaust (`v2`, ...) on üks andmete vorming. Mäng loeb seda, mille jaoks ta o
 
 `v2` on praegu ainult tee Tallinnast Raplasse ja selle ümbrus.
 
+`v3` katab lisaks Raplale Tallinna–Pärnu, Tallinna–Tartu ja Pärnu–Tartu tee, Pärnu ranniku ning Tartu ja Emajõe.
+
 ## Allikad ja litsentsid
 
 - Kaardiandmed © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright), detsember 2026
